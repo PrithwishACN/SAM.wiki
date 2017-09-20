@@ -16,3 +16,14 @@ Assignment 1:  ( All team members to  complete . Naveen to Lead)
 5.	Execute the test case on Chrome and show the result.
 6.	Create Git hub account , create project. Upload the project code base to GITHUB ( Prithwish to assist)
 7.	Configure GIT with eclipse ( Prithwish to assist)
+
+Action items: ( 20-Sep)
+1. Create GIT hub account on https://github.com  - ALL
+2. Configure Eclipse with "https://github.com/PrithwishACN/SAM" repo. - ALL
+3. Locally configure Selenium-Gherkin based test harness locally on Eclipse - Naveen . 
+4. Others pull the code via GIThub
+
+Instructions: 
+GIT: 
+1. Git Pull -> Git Commit -> Git push
+
